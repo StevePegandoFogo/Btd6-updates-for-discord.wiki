@@ -1,11 +1,11 @@
-Bloons TD 6 v29.0 - Notas de atualização!
+Bloons TD 6 v29.0 - Notas de atualização!       [Notes originais](https://www.reddit.com/r/btd6/comments/rbhs6d/bloons_td_6_update_notes_version_290/)
 Principais recursos novos
 Nova Torre Paragon: Navarch of the Seas!
 ![](https://preview.redd.it/gscgbxqmp8481.jpg?width=800&format=pjpg&auto=webp&s=862779d394317d5746fc6b557a715519b05779c4)
 Trazendo todos os 3 caminhos juntos sob o comando de um arco-comandante militar elegantemente vestido, conhecedor do mercado e adepto do código de pirata. Não há necessidade de um barco maior aqui.
 
 Gostamos de trazer o Navarch para a mistura, pois abrange a categoria militar e água
-mapas pesados. Com ênfase na criação de barcos, spam de destruidores para as primeiras rodadas e agricultura pop com o uso ativo de ganchos, o torna uma estrada muito difere[Notes originais](https://www.reddit.com/r/btd6/comments/rbhs6d/bloons_td_6_update_notes_version_290/)nte e divertida para a Paragon. O spam do Portable Lake em jogos não classificados também gerou boas risadas.
+mapas pesados. Com ênfase na criação de barcos, spam de destruidores para as primeiras rodadas e agricultura pop com o uso ativo de ganchos, o torna uma estrada muito diferente e divertida para a Paragon. O spam do Portable Lake em jogos não classificados também gerou boas risadas.
 
 Co-op Lobbies 2.0!
 
