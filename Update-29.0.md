@@ -1,4 +1,4 @@
-Bloons TD 6 v29.0 - Notas de atualização!       [Notes originais](https://www.reddit.com/r/btd6/comments/rbhs6d/bloons_td_6_update_notes_version_290/)
+[Notes originais](https://www.reddit.com/r/btd6/comments/rbhs6d/bloons_td_6_update_notes_version_290/) Bloons TD 6 v29.0 - Notas de atualização!     
 Principais recursos novos
 Nova Torre Paragon: Navarch of the Seas!
 ![](https://preview.redd.it/gscgbxqmp8481.jpg?width=800&format=pjpg&auto=webp&s=862779d394317d5746fc6b557a715519b05779c4)
